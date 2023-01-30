@@ -1,3 +1,4 @@
 # Welcome to the hogwarts wiki!
 ## Useful links
 [learning git](https://learngitbranching.js.org/)
+[python statistics cheat sheet](https://machinelearningmastery.com/statistical-hypothesis-tests-in-python-cheat-sheet/)
