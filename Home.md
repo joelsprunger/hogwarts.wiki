@@ -6,4 +6,4 @@
 * [mlflow](https://mlflow.org/docs/latest/quickstart.html)
 
 # Blogposts
-* [Recent nlp models] (https://www.topbots.com/leading-nlp-language-models-2020/#language-models-2022-7)
+* [Recent nlp models](https://www.topbots.com/leading-nlp-language-models-2020/#language-models-2022-7)
